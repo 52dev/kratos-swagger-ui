@@ -1,7 +1,7 @@
 package main
 
 import (
-	swaggerUI "github.com/tx7do/kratos-swagger-ui"
+	swaggerUI "github.com/52dev/kratos-swagger-ui"
 	"net/http"
 )
 

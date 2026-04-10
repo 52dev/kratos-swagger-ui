@@ -1,7 +1,7 @@
 package swaggerUI
 
 import (
-	"github.com/tx7do/kratos-swagger-ui/internal/swagger"
+	"github.com/52dev/kratos-swagger-ui/internal/swagger"
 )
 
 type HandlerOption func(opt *swagger.Config)

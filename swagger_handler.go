@@ -3,7 +3,7 @@ package swaggerUI
 import (
 	"net/http"
 
-	"github.com/tx7do/kratos-swagger-ui/internal/swagger"
+	"github.com/52dev/kratos-swagger-ui/internal/swagger"
 )
 
 // Handler handles swagger UI request.

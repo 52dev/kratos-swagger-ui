@@ -1,4 +1,4 @@
-module github.com/tx7do/kratos-swagger-ui
+module github.com/52dev/kratos-swagger-ui
 
 go 1.22
 
